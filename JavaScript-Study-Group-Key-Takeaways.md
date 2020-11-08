@@ -13,5 +13,12 @@
 * Use of Assignment operator (=) which is to assign a value to the variable
 * Initializing variable using the assignment operator 
 * Understanding Uninitialized Variables ('undefined')  
-
-
+## Day 2
+### Lessons
+* Understanding Case Sensitivity in Variables
+* Add Two Numbers with JavaScript
+* Subtract One Number from Another with JavaScript
+* Multiply Two Numbers with JavaScript
+* Divide One Number by Another with JavaScript
+* Increment a Number with JavaScript
+### Key Takeaways
