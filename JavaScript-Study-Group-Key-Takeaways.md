@@ -1,4 +1,12 @@
-### Day 1
+## Day 1
+### Lessons
+* Introduction to JavaScript
+* Comment Your JavaScript Code
+* Declare JavaScript Variables
+* Storing Values with the Assignment Operator
+* Initializing Variables with the Assignment Operator
+* Understanding Uninitialized Variables
+### Key Takeaways
 * Commenting (One-line or multi-line) our JS code
 * Use of variables which is a simple name to represent some data
 * Using the keyword var to declare a variable
