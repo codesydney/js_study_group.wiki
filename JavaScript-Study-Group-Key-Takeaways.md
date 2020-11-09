@@ -25,3 +25,11 @@
 * Basic arithmetic operations in JS 
 * Case sensitivity in variable naming. Camel casing is recommended. 
 * Incrementing a number in JS
+## Day 3
+### Lessons
+* Decrement a Number with JavaScript
+* Create Decimal Numbers with JavaScript
+* Multiply Two Decimals with JavaScript
+* Divide One Decimal by Another with JavaScript
+* Finding a Remainder in JavaScript
+* Compound Assignment With Augmented Addition
