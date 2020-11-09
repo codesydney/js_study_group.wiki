@@ -22,3 +22,6 @@
 * Divide One Number by Another with JavaScript
 * Increment a Number with JavaScript
 ### Key Takeaways
+* Basic arithmetic operations in JS 
+* Case sensitivity in variable naming. Camel casing is recommended. 
+* Incrementing a number in JS
