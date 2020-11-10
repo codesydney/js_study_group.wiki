@@ -38,7 +38,7 @@
 * Decrementing a number in JS
 * Using floating point numbers (ie. floats)
 * Compound assignments (eg. a += 12 which is the same as a = a + 12) 
-* Use of remainder (ie. %) operation
+* Use of remainder (ie. %) operator
 ## Day 4
 ### Lessons
 * Compound Assignment With Augmented Subtraction
