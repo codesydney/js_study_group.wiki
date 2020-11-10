@@ -33,3 +33,18 @@
 * Divide One Decimal by Another with JavaScript
 * Finding a Remainder in JavaScript
 * Compound Assignment With Augmented Addition
+### Key Takeaways
+* Still some basic arithmetic operations in JS 
+* Decrementing a number in JS
+* Using floating point numbers (ie. floats)
+* Compound assignments (eg. a += 12 which is the same as a = a + 12) 
+* Use of remainder (ie. %) operation
+## Day 4
+### Lessons
+* Compound Assignment With Augmented Subtraction
+* Compound Assignment With Augmented Multiplication
+* Compound Assignment With Augmented Division
+* Declare String Variables
+* Escaping Literal Quotes in Strings
+* Quoting Strings with Single Quotes
+
