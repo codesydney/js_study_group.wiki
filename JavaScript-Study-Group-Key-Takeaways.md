@@ -35,9 +35,9 @@
 * Compound Assignment With Augmented Addition
 ### Key Takeaways
 * Still some basic arithmetic operations in JS 
-* Decrementing a number in JS (eg. i--) 
+* Decrementing a number in JS (eg. i--;) 
 * Using floating point numbers (ie. floats)
-* Compound assignments (eg. a += 12 which is the same as a = a + 12) 
+* Compound assignments (eg. a += 12; which is the same as a = a + 12;) 
 * Use of remainder (ie. %) operator
 ## Day 4
 ### Lessons
