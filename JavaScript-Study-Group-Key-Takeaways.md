@@ -49,3 +49,13 @@
 * Quoting Strings with Single Quotes
 ### Key Takeaways
 * String variable declaration and the use of escape characters within a string
+## Day 5
+### Lessons
+* Escape Sequences in Strings
+* Concatenating Strings with Plus Operator
+* Concatenating Strings with the Plus Equals Operator
+* Constructing Strings with Variables
+* Appending Variables to Strings
+* Find the Length of a String
+
+
