@@ -49,6 +49,7 @@
 * Quoting Strings with Single Quotes
 ### Key Takeaways
 * String variable declaration and the use of escape characters within a string
+* More compound assignments involving other arithmetic operations
 ## Day 5
 ### Lessons
 * Escape Sequences in Strings
