@@ -47,4 +47,5 @@
 * Declare String Variables
 * Escaping Literal Quotes in Strings
 * Quoting Strings with Single Quotes
-
+### Key Takeaways
+* String variable declaration and the use of escape characters within a string
