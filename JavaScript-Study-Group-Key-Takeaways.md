@@ -72,3 +72,11 @@
 ### Key Takeaways
 * String slicing and indexing 
 * String is immutable (ie. cannot be changed) 
+## Day 7
+### Lessons
+* Store Multiple Values in one Variable using JavaScript Arrays
+* Nest one Array within Another Array
+* Access Array Data with Indexes
+* Modify Array Data With Indexes
+* Access Multi-Dimensional Arrays With Indexes
+* Manipulate Arrays With push()
