@@ -69,4 +69,6 @@
 * Use Bracket Notation to Find the Last Character in a String
 * Use Bracket Notation to Find the Nth-to-Last Character in a String
 * Word Blanks
-
+Key Takeaways
+* String slicing and indexing 
+* String is immutable (ie. cannot be changed) 
