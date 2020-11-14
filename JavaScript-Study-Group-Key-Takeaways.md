@@ -80,3 +80,23 @@
 * Modify Array Data With Indexes
 * Access Multi-Dimensional Arrays With Indexes
 * Manipulate Arrays With push()
+### Key Takeaways
+* Accessing multi-dimensional array elements 
+* Adding elements to an array using push()
+## Day 8
+### Lessons
+* Manipulate Arrays With pop()
+* Manipulate Arrays With shift()
+* Manipulate Arrays With unshift()
+* Shopping List
+* Write Reusable JavaScript with Functions
+* Passing Values to Functions with Arguments
+* Global Scope and Functions
+* Local Scope and Functions
+* Global vs. Local Scope in Functions
+* Return a Value from a Function with Return
+* Understanding Undefined Value returned from a Function
+* Assignment with a Returned Value
+* Stand in Line
+* Understanding Boolean Values
+* Use Conditional Logic with If Statements
