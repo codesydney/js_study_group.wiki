@@ -100,3 +100,4 @@
 * Stand in Line
 * Understanding Boolean Values
 * Use Conditional Logic with If Statements
+### Key Takeaways
