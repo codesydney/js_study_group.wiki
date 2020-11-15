@@ -6,6 +6,7 @@
 * Storing Values with the Assignment Operator
 * Initializing Variables with the Assignment Operator
 * Understanding Uninitialized Variables
+## Day 1
 ### Key Takeaways
 * Commenting (One-line or multi-line) our JS code
 * Use of variables. A variable is a simple name to represent some data
@@ -21,6 +22,7 @@
 * Multiply Two Numbers with JavaScript
 * Divide One Number by Another with JavaScript
 * Increment a Number with JavaScript
+## Day 2
 ### Key Takeaways
 * Basic arithmetic operations in JS 
 * Case sensitivity in variable naming. Camel casing is recommended. 
@@ -33,6 +35,7 @@
 * Divide One Decimal by Another with JavaScript
 * Finding a Remainder in JavaScript
 * Compound Assignment With Augmented Addition
+## Day 3
 ### Key Takeaways
 * Still some basic arithmetic operations in JS 
 * Decrementing a number in JS (eg. i--;) 
@@ -47,6 +50,7 @@
 * Declare String Variables
 * Escaping Literal Quotes in Strings
 * Quoting Strings with Single Quotes
+## Day 4
 ### Key Takeaways
 * String variable declaration and the use of escape characters within a string
 * More compound assignments involving other arithmetic operations
@@ -58,6 +62,7 @@
 * Constructing Strings with Variables
 * Appending Variables to Strings
 * Find the Length of a String
+## Day 5
 ### Key Takeaways
 * String manipulation
 * Use of length property 
@@ -69,6 +74,7 @@
 * Use Bracket Notation to Find the Last Character in a String
 * Use Bracket Notation to Find the Nth-to-Last Character in a String
 * Word Blanks
+## Day 6
 ### Key Takeaways
 * String slicing and indexing 
 * String is immutable (ie. cannot be changed) 
@@ -80,6 +86,7 @@
 * Modify Array Data With Indexes
 * Access Multi-Dimensional Arrays With Indexes
 * Manipulate Arrays With push()
+## Day 7
 ### Key Takeaways
 * Accessing multi-dimensional array elements 
 * Adding elements to an array using push()
@@ -100,4 +107,9 @@
 * Stand in Line
 * Understanding Boolean Values
 * Use Conditional Logic with If Statements
+## Day 8
 ### Key Takeaways
+* Brief introduction to data structures particularly queue
+* Variable scope
+* Functions 
+* Conditional statements 
