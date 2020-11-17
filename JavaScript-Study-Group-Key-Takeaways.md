@@ -151,7 +151,7 @@
 * Mainly the use of switch statement 
 * Quick intro to JS Objects
 ## Day 11
-### Key Scope
+### Scope
 * Accessing Object Properties with Bracket Notation
 * Accessing Object Properties with Variables
 * Updating Object Properties
