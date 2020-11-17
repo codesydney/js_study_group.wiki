@@ -148,3 +148,17 @@
 * Accessing Object Properties with Dot Notation
 ## Day 10
 ### Key Takeaways
+* Mainly the use of switch statement 
+* Quick intro to JS Objects
+## Day 11
+### Key Scope
+* Accessing Object Properties with Bracket Notation
+* Accessing Object Properties with Variables
+* Updating Object Properties
+* Add New Properties to a JavaScript Object
+* Delete Properties from a JavaScript Object
+* Using Objects for Lookups
+* Testing Objects for Properties
+* Manipulating Complex Objects
+* Accessing Nested Objects
+* Accessing Nested Arrays
