@@ -162,3 +162,22 @@
 * Manipulating Complex Objects
 * Accessing Nested Objects
 * Accessing Nested Arrays
+## Day 11
+### Key Takeaways
+* All about accessing and manipulating object properties
+* Quick intro to JSON (JavaScript Object Notation) data interchange format
+## Day 12
+### Scope
+* Record Collection
+* Iterate with JavaScript While Loops
+* Iterate with JavaScript For Loops
+* Iterate Odd Numbers With a For Loop
+* Count Backwards With a For Loop
+* Iterate Through an Array with a For Loop
+* Nesting For Loops
+* Iterate with JavaScript Do...While Loops
+* Replace Loops using Recursion
+* Profile Lookup
+## Day 12
+### Key Takeaways
+
