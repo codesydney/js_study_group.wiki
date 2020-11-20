@@ -195,3 +195,7 @@
 * Use Recursion to Create a Range of Numbers
 ## Day 13
 ### Key Takeaways
+* Randomisation in JS
+* Coercing/type casting String into Int 
+* The use of ternary operators 
+* More recursion
