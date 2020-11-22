@@ -1,3 +1,4 @@
+# Basic JavaScript
 ## Day 1
 ### Lessons
 * Introduction to JavaScript
@@ -199,3 +200,13 @@
 * Coercing/type casting String into Int 
 * The use of ternary operators 
 * More recursion
+# ES6
+## Day 14
+### Scope
+* Introduction to the ES6 Challenges
+* Explore Differences Between the var and let Keywords
+* Compare Scopes of the var and let Keywords
+* Declare a Read-Only Variable with the const Keyword
+* Mutate an Array Declared with const
+## Day 14
+### Key Takeaways
