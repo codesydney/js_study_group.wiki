@@ -210,3 +210,15 @@
 * Mutate an Array Declared with const
 ## Day 14
 ### Key Takeaways
+* let keyword limits variable scope to the block, statement of expression
+* const keyword makes a variable read-only
+* objects (including arrays and functions) assigned to a variable using const are still mutable. Using the const declaration only prevents reassignment of the variable identifier.
+## Day 15
+### Scope
+Prevent Object Mutation
+Use Arrow Functions to Write Concise Anonymous Functions
+Write Arrow Functions with Parameters
+Set Default Parameters for Your Functions
+Use the Rest Parameter with Function Parameters
+## Day 15
+### Key Takeaways
