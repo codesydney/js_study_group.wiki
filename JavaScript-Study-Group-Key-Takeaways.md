@@ -222,3 +222,19 @@
 * Use the Rest Parameter with Function Parameters
 ## Day 15
 ### Key Takeaways
+* The use of Object.freeze() to make objects immutable
+* Using Arrow Functions
+* The use of Rest Parameter (e.g. function myFun(a, b, ...manyMoreArgs) {})
+
+
+## Day 16
+### Scope
+* Use the Spread Operator to Evaluate Arrays In-Place
+* Use Destructuring Assignment to Extract Values from Objects
+* Use Destructuring Assignment to Assign Variables from Objects
+* Use Destructuring Assignment to Assign Variables from Nested Objects
+* Use Destructuring Assignment to Assign Variables from Arrays
+
+## Day 16
+### Key Takeaways
+
