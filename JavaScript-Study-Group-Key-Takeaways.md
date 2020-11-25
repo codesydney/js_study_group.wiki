@@ -234,7 +234,7 @@
 * Use Destructuring Assignment to Assign Variables from Arrays
 ## Day 16
 ### Key Takeaways
-* Use Destructuring Assignment to Assign Variables from Arrays
+* Destructuring is unpacking values from arrays, or properties from objects, into distinct variables
 ## Day 17
 ### Scope
 * Use Destructuring Assignment with the Rest Parameter to Reassign Array Elements
