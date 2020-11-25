@@ -233,7 +233,7 @@
 * Use Destructuring Assignment to Assign Variables from Nested Objects
 * Use Destructuring Assignment to Assign Variables from Arrays
 ## Day 16
-### Key Takeaways
+### Key Takeaway/s
 * Destructuring is unpacking values from arrays, or properties from objects, into distinct variables
 ## Day 17
 ### Scope
@@ -243,4 +243,4 @@
 * Write Concise Object Literal Declarations Using Object Property Shorthand
 * Write Concise Declarative Functions with ES6
 ## Day 17
-### Key Takeaways
+### Key Takeaway/s
