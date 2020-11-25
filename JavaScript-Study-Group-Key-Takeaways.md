@@ -225,8 +225,6 @@
 * The use of Object.freeze() to make objects immutable
 * Using Arrow Functions
 * The use of Rest Parameter (e.g. function myFun(a, b, ...manyMoreArgs) {})
-
-
 ## Day 16
 ### Scope
 * Use the Spread Operator to Evaluate Arrays In-Place
@@ -234,7 +232,15 @@
 * Use Destructuring Assignment to Assign Variables from Objects
 * Use Destructuring Assignment to Assign Variables from Nested Objects
 * Use Destructuring Assignment to Assign Variables from Arrays
-
 ## Day 16
 ### Key Takeaways
-
+* Use Destructuring Assignment to Assign Variables from Arrays
+## Day 17
+### Scope
+* Use Destructuring Assignment with the Rest Parameter to Reassign Array Elements
+* Use Destructuring Assignment to Pass an Object as a Function's Parameters
+* Create Strings using Template Literals
+* Write Concise Object Literal Declarations Using Object Property Shorthand
+* Write Concise Declarative Functions with ES6
+## Day 17
+### Key Takeaways
