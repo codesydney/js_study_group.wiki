@@ -258,3 +258,14 @@
 * Reuse JavaScript Code Using import
 ## Day 18
 ### Key Takeaways
+## Day 19
+### Scope
+* Use * to Import Everything from a File
+* Create an Export Fallback with export default
+* Import a Default Export
+* Create a JavaScript Promise
+* Complete a Promise with resolve and reject
+* Handle a Fulfilled Promise with then
+* Handle a Rejected Promise with catch
+## Day 19
+### Key Takeaways
