@@ -244,6 +244,11 @@
 * Write Concise Declarative Functions with ES6
 ## Day 17
 ### Key Takeaways
+* Destructuring with Rest Parameter
+* Destructured object as parameter to a function
+* Use of template literals 
+* Literal Declarations 
+* Declarative Functions 
 ## Day 18
 ### Scope
 * Use class Syntax to Define a Constructor Function
