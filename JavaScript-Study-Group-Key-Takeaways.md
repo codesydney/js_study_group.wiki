@@ -258,6 +258,9 @@
 * Reuse JavaScript Code Using import
 ## Day 18
 ### Key Takeaways
+* Class syntax
+* Getters and Setters
+* Module script for sharing, exporting and importing JS code
 ## Day 19
 ### Scope
 * Use * to Import Everything from a File
