@@ -272,3 +272,4 @@
 * Handle a Rejected Promise with catch
 ## Day 19
 ### Key Takeaways
+* JavaScript Promise
